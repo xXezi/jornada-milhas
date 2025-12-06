@@ -1,0 +1,33 @@
+header{
+  background-color: black;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+
+  img{
+    width: 150px;
+  }
+}
+
+.div-img-logo {
+  display: flex;
+  flex: 1;
+}
+
+.div-header{
+  width: 900px;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 12px;
+}
+
+.div-link-milhas a{
+  color: white;
+  margin-right: 20px;
+}
+
+.div-link-sobre{
+  margin-right: 20px;
+  color: white;
+}
